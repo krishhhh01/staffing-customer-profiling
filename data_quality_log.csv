@@ -1,0 +1,10 @@
+,records
+Duplicate rows removed,360
+Region labels standardised,1251
+Customer-type labels standardised,1217
+Signup dates that could not be parsed,0
+Spend values that could not be parsed,0
+Impossible ages set to missing,162
+Ages filled (customer-type median),706
+Company sizes filled (customer-type median),293
+Missing industry set to Unknown,284

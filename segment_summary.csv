@@ -1,0 +1,7 @@
+segment,customers,pct_customers,revenue_cr,pct_revenue,median_orders,median_recency_days
+1. Champions,1357,12.9,383.7,53.9,19.0,31.0
+2. Frequent buyers,731,7.0,27.4,3.8,12.0,31.0
+3. Big-ticket buyers,512,4.9,65.7,9.2,7.0,28.0
+4. Occasional buyers,4742,45.2,83.4,11.7,3.0,30.0
+5. At-risk (lapsed >90d),2061,19.6,151.4,21.3,5.0,131.0
+6. No purchases,1097,10.4,0.0,0.0,0.0,
